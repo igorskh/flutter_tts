@@ -11,6 +11,8 @@
 .project
 .svn/
 bin/
+.build/
+.swiftpm/
 
 # IntelliJ related
 *.iml
