@@ -1,5 +1,12 @@
 # ChangeLog
 
+## 4.2.6
+
+### Features
+
+- **iOS:** Add Swift Package Manager support
+- **Android:** Support built-in Kotlin of AGP 9
+
 ## 4.2.5
 
 ### Fixes
